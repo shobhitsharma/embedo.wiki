@@ -62,11 +62,31 @@ https://youtu.be/[VIDEO_ID]
 
 ## Pinterest
 
-Currently supports embedding Pins, no boards or profile support yet.
+By defaults, supports Pins embed.
 
 ```
 https://www.pinterest.com/pin/[PIN_ID]
 https://www.pinterest(.co.uk|.de|ANY)/pin/[PIN_ID]/
+```
+
+To embed Board:
+
+```js
+embedo.load(HTMLElement, 'https://www.pinterest.com/pinterest/official-news/', {
+  'data-pin-do': 'embedBoard',
+  'data-pin-board-width': 400,
+  'data-pin-scale-height': 240,
+  'data-pin-scale-width': 80,
+  'strict': true // To allow above size dimensions to be used
+})
+```
+
+To embed Profile:
+
+```js
+embedo.load(HTMLElement, 'https://www.pinterest.com/pinterest/', {
+  'data-pin-do': 'embedUser'
+})
 ```
 
 **Resources**
@@ -79,5 +99,5 @@ The external links, based upon detected mime gets embed either in `<iframe>` or 
 Its also possible to override the HTML Tag using:
 
 ```js
-embedo.load('https://my.awesome/url/here', { tagName: 'embed' })
+embedo.load(HTMLElement, 'https://my.awesome/url/here', { tagName: 'embed' })
 ```
