@@ -1,5 +1,80 @@
-**Embedo** is third party content embed plugin with features having events and resizing. It provides a layer above popular social media sites native embed snippets making it easier to hook content without modifying much code.
+# embedo [![npm](https://img.shields.io/npm/v/embedo.svg)](https://npmjs.org/package/embedo)
 
-### [Options](https://github.com/shobhitsharma/embedo/wiki/Options)
-### [API](https://github.com/shobhitsharma/embedo/wiki/API)
-### [Usage](https://github.com/shobhitsharma/embedo/wiki/Usage)
+<img src="https://cdn01.onzu.com/2017/3/5/14/embedo.png" height="200" align="right">
+
+> **Embedo** adds a layer on top of third party embed APIs while ensuring best practices and native guidelines for each component. It takes cares of resizing the container, emitting necessary events and with support for native and external options to be pass along.
+
+### [Options](https://github.com/shobhitsharma/embedo/wiki/Options) | [API](https://github.com/shobhitsharma/embedo/wiki/API) | [Usage](https://github.com/shobhitsharma/embedo/wiki/Usage)
+
+### What's currently supported?
+
+* Facebook URLs containing post, photos and videos
+* Twitter URLs containing user timeline and tweets
+* YouTube videos URLs, playlists will play in loop
+* Instagram URLs containing posts and videos
+* Pinterest URLs containing board, profile and pins
+* Vimeo URLs containing videos
+* Github URLs containing gists
+* Google Maps URLs containing cordinates to a location
+* Embeds other urls or .pdf, .mp4, .webm and many formats as alternative
+* Embeds any URL that fulfils HTTP access control (CORS) policy
+* Supports IE9+ and all modern browsers.
+
+***
+
+## Installation
+
+```sh
+$ npm install embedo --save
+$ yarn add embedo
+$ bower install embedo
+```
+
+Alternatively, import using CDN while updating `version` as per requirements from any script below:
+
+```html
+<script type="text/javascript" src="https://unpkg.com/embedo/embedo.min.js"></script>
+<script type="text/javascript" src="https://unpkg.com/embedo[@VERSION]/embedo.min.js"></script>
+```
+
+## Setup
+
+Embedo supports AMD and CommonJS modules.
+
+```js
+import Embedo from '/path/to/vendor';
+
+// Initialize once (prefer globally)
+const embedo = new Embedo({
+ facebook: {
+    appId: 'my_app_id', // Enable facebook SDK
+    version: 'v2.10'
+  },
+  twitter: true,  // Enable twitter SDK
+  instagram: true,  // Enable instagram SDK
+  pinterest: true  // Enable pinterest SDK,
+  googlemaps: {
+    key: 'my_api_key' // Enables google maps API
+  }
+});
+
+// Then call .load() method from anywhere
+embedo.load(<HTMLElement[object]>, <URL[string]>, <options[object]*optional>);
+
+// OR Chaining methods and callback
+embedo
+  .load(HTMLElement, URL, options)
+  .done(Function)
+  .fail(Function)
+
+// OR storing in a variable
+let my_embedo = embedo.load(HTMLElement, URL)
+my_embedo.done(Function);
+my_embedo.fail(Function);
+```
+
+Also, an example can be [found here](https://codepen.io/shobhitsharma/pen/yojJZp).
+
+## Changelog
+
+See [all releases](https://github.com/shobhitsharma/embedo/releases) with specs or necessary update logs.
