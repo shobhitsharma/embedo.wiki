@@ -6,6 +6,8 @@ Embedo only allows public URLs to be embedded fulfilling Cross Domain policies. 
 
 - [Documentation](https://shobhitsharma.github.io/embedo/docs)
 - [Demo or Live Test](https://shobhitsharma.github.io/embedo)
+- [Codepen - Demo](https://codepen.io/shobhitsharma/pen/yojJZp)
+- [Codepen - Using with React](https://codepen.io/shobhitsharma/pen/prOGzd)
 
 ## Facebook Posts
 
