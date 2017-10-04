@@ -1,5 +1,3 @@
-## API Methods
-
 Embedo exposes following functions that you need after including the library:
 
 ### .load()
