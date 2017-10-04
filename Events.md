@@ -14,7 +14,7 @@ embedo.load(arguments).done(Function).fail(Function)
 
 ## Global Events
 
-| Listeners   | Methods  |  Description                                |
+| Event   | Dispatchers  |  Description                                |
 | ------------|----------|---------------------------------------------|
 | `watch`     | on/once/off   |  When an element has loaded or size is modified in DOM|
 | `refresh`   | on/once/off   |  When a refresh event is finished      |
