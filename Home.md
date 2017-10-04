@@ -74,4 +74,10 @@ https://www.pinterest(.co.uk|.de|ANY)/pin/[PIN_ID]/
 
 ## Others
 
-The other links, based upon detected mime gets embed either in `<iframe>` or `<video>` elements (The `tagName` filed in options can be passed to override this. eg. `{ tagName: 'embed' }`.)
+The external links, based upon detected mime gets embed either in `<iframe>` or `<video>` elements. These could be any URL possible which has public access or cross domain disabled.
+
+Its also possible to override the HTML Tag using:
+
+```js
+embedo.load('https://my.awesome/url/here', { tagName: 'embed' })
+```
