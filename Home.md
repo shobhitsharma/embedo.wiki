@@ -70,7 +70,3 @@ my_embedo.fail(Function);
 ```
 
 Also, an example can be [found here](https://codepen.io/shobhitsharma/pen/yojJZp).
-
-## Changelog
-
-See [all releases](https://github.com/shobhitsharma/embedo/releases) with specs or necessary update logs.
