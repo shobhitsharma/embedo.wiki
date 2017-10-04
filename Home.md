@@ -1,11 +1,7 @@
-# embedo - Embed Guidelines
+# embedo Wiki
 
-Embedo only allows public URLs to be embedded fulfilling Cross Domain policies. If you try to embed something that is out-of-domain scope where the script has executed or not allowed with CORS, those URLs should be avoided. 
+Embedo is third party content embed plugin with features having events and resizing. It provides a layer above popular social media sites native embed snippets making it easier to hook content without modifying much code.
 
-Embedo uses oEmbed API endpoints for facebook, twitter, instagram and vimeo acting more as a wrapper around respective API which allows using existing field-value set as descriptive in the documentation.
-
-### Options
-
-### API
-
-### Usage
+### [Options](https://github.com/shobhitsharma/embedo/wiki/Options)
+### [API](https://github.com/shobhitsharma/embedo/wiki/API)
+### [Usage](https://github.com/shobhitsharma/embedo/wiki/Usage)
