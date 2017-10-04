@@ -1,3 +1,5 @@
+# embedo Embed Guidelines
+
 Embedo only allows public URLs to be embedded fulfilling Cross Domain policies. If you try to embed something that is out-of-domain scope where the script has executed or not allowed with CORS, those URLs should be avoided.
 
 ## Quick Links
