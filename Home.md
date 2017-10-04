@@ -23,6 +23,8 @@ https://www.facebook.com/pages/[FACEBOOK_HANDLE]/posts/[POST_ID_HERE]
 https://www.facebook.com/pages/[FACEBOOK_HANDLE]/videos/[POST_ID_HERE]/
 ```
 
+PS: If you're running this in a headless browsers (eg. phantom) or demos on jsfiddle/codepen/etc, facebook SDK will throw security exception due to recent changes in their server. But it will work normally when script is imported.
+
 **Resources**
 - [oEmbed API Documentation](https://developers.facebook.com/docs/plugins/oembed-endpoints)
 
@@ -62,7 +64,7 @@ https://youtu.be/[VIDEO_ID]
 
 ## Pinterest
 
-By defaults, supports Pins embed.
+By default, supports Pins embed.
 
 ```
 https://www.pinterest.com/pin/[PIN_ID]
