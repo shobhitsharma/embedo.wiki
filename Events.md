@@ -29,3 +29,16 @@ embedo.on('refresh', (request, data) => {});
 embedo.on('destroy', (request) => {});
 embedo.on('error', (error) => {});
 ```
+
+### postMessage Listener
+
+To listen to each time embedo renders an element successfully, it can also be decoded through:
+
+```js
+window.addEventListener('message', function(e) {
+  if (e.data.match(/embedo.rendered/)) {
+    var decoded_message = JSON.parse(e.data.replace('embedo.rendered=', ''));
+    console.log('warn', e, decoded_message);
+  }
+}, false);
+```
