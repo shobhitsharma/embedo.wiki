@@ -1,6 +1,8 @@
 # embedo - Embed Guidelines
 
-Embedo only allows public URLs to be embedded fulfilling Cross Domain policies. If you try to embed something that is out-of-domain scope where the script has executed or not allowed with CORS, those URLs should be avoided.
+Embedo only allows public URLs to be embedded fulfilling Cross Domain policies. If you try to embed something that is out-of-domain scope where the script has executed or not allowed with CORS, those URLs should be avoided. 
+
+Embedo uses oEmbed API endpoints for facebook, twitter, instagram and vimeo acting more as a wrapper around respective API which allows using existing field-value set as descriptive in the documentation.
 
 ## Quick Links
 
@@ -11,7 +13,7 @@ Embedo only allows public URLs to be embedded fulfilling Cross Domain policies. 
 
 ## Facebook Posts
 
-This supports only **public posts**, mostly Pages. If you see `settings` icon with tooltip saying "Custom", that requires facebook authorization, so only `globe` icon ones should be embedded. 
+This supports only **public posts**, mostly Pages. If you see `settings` icon with a tooltip saying "Custom", that requires facebook authorization, so only `globe` icon ones should be embedded. 
 
 The URL must contain the `pageId` or `pageUsername` and URL for photos, posts or videos should look or closer which support [this expression](https://www.regexpal.com/94994).
 
@@ -23,18 +25,33 @@ https://www.facebook.com/pages/[FACEBOOK_HANDLE]/posts/[POST_ID_HERE]
 https://www.facebook.com/pages/[FACEBOOK_HANDLE]/videos/[POST_ID_HERE]/
 ```
 
-PS: If you're running this in a headless browsers (eg. phantom) or demos on jsfiddle/codepen/etc, facebook SDK will throw security exception due to recent changes in their server. But it will work normally when script is imported.
+PS: If you're running this in headless browsers (eg. phantom) or demos on jsfiddle/codepen/etc, facebook SDK will throw security exception due to recent changes in their server. But it will work normally when script is imported.
 
 **Resources**
 - [oEmbed API Documentation](https://developers.facebook.com/docs/plugins/oembed-endpoints)
 
-## Tweets
+## Twitter - Tweets, Timelines and Grid
 
-This is straightforward, the exact twitter URL can be embedded.
+This is straightforward, the exact twitter URL can be embedded while passing options from oembed API.
 
 ```
 https://twitter.com/[TWITTER_HANDLE]
 https://twitter.com/[TWITTER_HANDLE]/status/[TWEET_ID]
+https://twitter.com/[TWITTER_HANDLE]/timelines/[TIMELINE_ID]
+```
+
+**For Timeline embed:**
+
+```js
+embedo.load(HTMLElement, 'https://twitter.com/TwitterDev/timelines/539487832448843776')
+```
+
+**For Timeline Grid embed:**
+
+```js
+embedo.load(HTMLElement, 'https://twitter.com/TwitterDev/timelines/539487832448843776', {
+  widget_type: 'grid'
+})
 ```
 
 **Resources**
@@ -52,7 +69,7 @@ https://www.instagram.com/p/[POST_ID_HERE]
 **Resources**
 - [Instagram Embed Guidelines](https://www.instagram.com/developer/embedding/)
 
-## YouTube
+## YouTube Videos
 
 Supports URLs matching `/watch?v=` or `/embed` in URL should work. Avoid playlist(s) URL.
 
@@ -80,7 +97,7 @@ https://www.pinterest.com/pin/[PIN_ID]
 https://www.pinterest(.co.uk|.de|ANY)/pin/[PIN_ID]/
 ```
 
-To embed Board:
+**For Board embed:**
 
 ```js
 embedo.load(HTMLElement, 'https://www.pinterest.com/pinterest/official-news/', {
@@ -92,7 +109,7 @@ embedo.load(HTMLElement, 'https://www.pinterest.com/pinterest/official-news/', {
 })
 ```
 
-To embed Profile:
+**For Profile embed:**
 
 ```js
 embedo.load(HTMLElement, 'https://www.pinterest.com/pinterest/', {
@@ -105,7 +122,7 @@ embedo.load(HTMLElement, 'https://www.pinterest.com/pinterest/', {
 
 ## Others
 
-The external links, based upon detected mime gets embed either in `<iframe>` or `<video>` elements. These could be any URL possible which has public access or cross domain disabled.
+The external links, based upon detected mime gets embed either in `<iframe>` or `<video>` elements. These could be any URL possible which has public access or cross-domain disabled.
 
 Its also possible to override the HTML Tag using:
 
