@@ -62,6 +62,15 @@ https://www.youtube.com/embed/[VIDEO_ID]
 https://youtu.be/[VIDEO_ID]
 ```
 
+## Vimeo
+
+Supports URLs matching video or channel links.
+
+```
+https://vimeo.com/[VIDEO_ID]
+https://vimeo.com/channels/[CHANNEL_HANDLE]/[VIDEO_ID]
+```
+
 ## Pinterest
 
 By default, supports Pins embed.
