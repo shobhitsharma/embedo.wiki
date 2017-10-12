@@ -1,6 +1,4 @@
-Embedo only works for public URI having no authentication required or promising cross-domain policies of the host.
-
-Embedo uses oEmbed API endpoints for facebook, twitter, instagram and vimeo which acts as a wrapper around respective API allowing to use field-value sets directly from API as descriptive in the documentation.
+Embedo only works for public URI having no authentication required or promising cross-domain policies of the host. It uses oEmbed API endpoints for facebook, twitter, instagram and vimeo acting more as a wrapper around respective API which allows using existing field-value set as explained further in documentation.
 
 ## Quick Links
 
