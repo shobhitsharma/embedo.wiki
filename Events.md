@@ -35,7 +35,7 @@ embedo.on('error', (error) => {});
 To listen to each time embedo renders an element successfully, it can also be decoded through:
 
 ```js
-window.addEventListener('message', function(event) {
+window.addEventListener('message', function (event) {
   if (event.data && Array.isArray(event.data) && event.data.indexOf('embedo') !== -1) {
     var decoded_message = JSON.parse(event.data[2]);
     console.log('warn', event, decoded_message);
