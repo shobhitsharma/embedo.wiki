@@ -2,11 +2,12 @@ The `options` are native and external based as described below:
 
 ## **Native Options**
 
-| Parameter       | Type     | Default    | Description                                    |
-| -------------   |----------|------------|------------------------------------------------|
-| `width`      | number   | null      | Custom width of container (gets ignored if not supported via SDK)|
-| `height`       | number   | null      | Custom height of container (gets ignored if not supported via SDK)|                      | `centerize`     | boolean  | false      | Centering rendered element to center horizontally or vertically|
-| `strict`     | boolean  | false      | Enable or disable auto-resizing functionality|
+| Parameter     | Type     | Default   | Description                                    |
+| ------------- |----------|-----------|------------------------------------------------|
+| `width`       | number   | null      | Custom width of container (gets ignored if not supported via SDK) |
+| `height`      | number   | null      | Custom height of container (gets ignored if not supported via SDK) |  
+| `centerize`   | boolean  | false     | Centering rendered element to center horizontally or vertically |
+| `strict`      | boolean  | false     | Enable or disable auto-resizing functionality |
 
 ## **External Options**
 
