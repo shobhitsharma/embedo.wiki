@@ -35,7 +35,9 @@ embedo.load(
 
 // For article mode, where size or centering wont matter, use:
 embedo.load(
-  document.getElementById("embedo-youtube-embed"), ["my://awesome/url1", "my://awesome/url2"], {
+  document.getElementById("embedo-youtube-embed"), 
+  ["my://awesome/url1", "my://awesome/url2"], 
+  {
     centerize: false,
     strict: true
   }
