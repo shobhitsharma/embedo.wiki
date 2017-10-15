@@ -12,10 +12,16 @@ Due to incongruent third party restrictions regarding sizes, additional function
 
 ### .render()
 
-For single instance with similar arguments, render method can also be called.
+For single instance with similar arguments, render method can also be called which also returns a callback.
 
 ```js
 embedo.render(<HTMLElement{}>, <URL[string]>, <options[{}*optional]>, <callback|Function>)
+```
+
+Example:
+
+```js
+embedo.render($('#el').get(0), 'my://url/goes/here', function (err, result) { ... })
 ```
 
 ### .refresh()
