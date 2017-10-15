@@ -22,7 +22,26 @@ The `options` are native and external based as described below:
 ## Examples
 
 ```js
-// Embeds youtube video by passing native options
+
+// Defaults when no option argument is passed
+embedo.load(
+  document.getElementById("embedo-youtube-embed"), "my://awesome/url", {
+    width: null,
+    height: null,
+    centerize: true,
+    strict: false
+  }
+);
+
+// For article mode, where size or centering wont matter, use:
+embedo.load(
+  document.getElementById("embedo-youtube-embed"), ["my://awesome/url1", "my://awesome/url2"], {
+    centerize: false,
+    strict: true
+  }
+);
+
+// Example to embed youtube video by passing native options
 embedo.load(
   document.getElementById("embedo-youtube-embed"),
   "https://www.youtube.com/embed/vn2qXpcon-s", {
