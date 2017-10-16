@@ -21,7 +21,7 @@ embedo
 
 ## .render()
 
-For single instance with similar arguments, render method can also be called which also returns a callback.
+For single instance with similar arguments, render method can alternatively be called which returns a callback instead.
 
 ```js
 embedo.render(<HTMLElement{}>, <URL[string]>, <options[{}*optional]>, <callback|Function>)
