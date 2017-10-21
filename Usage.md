@@ -2,23 +2,25 @@ Embedo only works for public URI having no authentication required or promising 
 
 ## Quick Links
 
-- [Webpage](https://shobhitsharma.github.io/embedo)
 - [Demo or Live Test](https://shobhitsharma.github.io/embedo)
 - [Codepen - Demo](https://codepen.io/shobhitsharma/pen/yojJZp)
 - [Codepen - Using with React](https://codepen.io/shobhitsharma/pen/prOGzd)
 
-## Facebook Posts
+## Facebook - Page, Posts or Comments
 
 This supports only **public posts**, mostly Pages. If you see `settings` icon with a tooltip saying "Custom", that requires facebook authorization, so only `globe` icon ones should be embedded. 
 
 The URL must contain the `pageId` or `pageUsername` and URL for photos, posts or videos should look or closer which support [this expression](https://www.regexpal.com/94994).
 
 ```bash
+https://www.facebook.com/[FACEBOOK_HANDLE]
 https://www.facebook.com/[FACEBOOK_HANDLE]/photos/[SESSION_OR_USER_SCOPE_ID]/[POST_ID_HERE]
 https://www.facebook.com/[FACEBOOK_HANDLE]/posts/[POST_ID_HERE]
 https://www.facebook.com/[FACEBOOK_HANDLE]/videos/[POST_ID_HERE]/
 https://www.facebook.com/pages/[FACEBOOK_HANDLE]/posts/[POST_ID_HERE]
-https://www.facebook.com/pages/[FACEBOOK_HANDLE]/videos/[POST_ID_HERE]/
+https://www.facebook.com/pages/[FACEBOOK_HANDLE]/videos/[POST_ID_HERE]
+https://www.facebook.com/[FACEBOOK_HANDLE]/posts/[POST_ID_HERE]?comment_id=[COMMENT_ID]
+https://www.facebook.com/[FACEBOOK_HANDLE]/posts/[POST_ID_HERE]?reply_comment_id=[REPLY_COMMENT_ID]
 ```
 
 PS: If you're running this in headless browsers (eg. phantom) or demos on jsfiddle/codepen/etc, facebook SDK will throw security exception due to recent changes in their server. But it will work normally when script is imported.
