@@ -4,6 +4,7 @@ Embedo only works for public URI having no authentication required or promising 
 
 - [Demo or Live Test](https://shobhitsharma.github.io/embedo)
 - [Codepen - Demo](https://codepen.io/shobhitsharma/pen/yojJZp)
+- [Codepen - Article Demo](https://codepen.io/shobhitsharma/pen/JOPWvP)
 - [Codepen - Using with React](https://codepen.io/shobhitsharma/pen/prOGzd)
 
 ## Facebook - Page, Posts or Comments
