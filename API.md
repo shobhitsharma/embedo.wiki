@@ -27,15 +27,12 @@ For single instance with similar arguments, render method can alternatively be c
 embedo.render(<HTMLElement{}>, <URL[string]>, <options[{}*optional]>, <callback|Function>)
 ```
 
-**Example**
+## .domify()
+
+Embeds content in having `data-embedo-url` attribute to it. It will be called during init automatically, but also can be re-initialized with following call. Additional options can be passed with `data-embedo-*` suffix as shown in [example here](https://github.com/shobhitsharma/embedo/blob/master/test/index.dom.html).
 
 ```js
-embedo.render($('#el').get(0), 'my://url/goes/here', function (err, result) {
-  if (err) {
-    return err;
-  }
-  console.log('Embedo rendered', result);
-})
+embedo.domify()
 ```
 
 ## .refresh()
