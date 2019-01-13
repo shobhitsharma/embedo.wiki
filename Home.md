@@ -44,10 +44,16 @@ Alternatively, import using CDN while updating `version` as per requirements fro
 
 ## Setup
 
-#### CommonJS / AMD
+#### Case 1: CommonJS / AMD
 
 ```js
 import Embedo from '/path/to/vendor';
+
+// Add to `global.d.ts`
+declare module "embedo"
+
+// Import unless `allowSyntheticDefaultImports` is set
+import * as Embedo from '/path/to/vendor';
 
 // Initialize once (prefer globally)
 const embedo = new Embedo({
@@ -80,7 +86,7 @@ my_embedo.fail(Function);
 
 Also, an example can be [found here](https://codepen.io/shobhitsharma/pen/yojJZp).
 
-#### HTML
+#### Case 2: HTML
 
 ```html
 ...
