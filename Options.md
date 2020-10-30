@@ -8,6 +8,7 @@ new Embedo({
   facebook: {
     version: "v3.2",
     appId: "269918776508696",
+    access_token: "f4k3t0k3n",
     xfbml: true
   }
 });
@@ -16,7 +17,11 @@ new Embedo({
 new Embedo({ twitter: true });
 
 // Enabled instagram SDK
-new Embedo({ instagram: true });
+new Embedo({ 
+  instagram: { 
+    access_token: "f4k3t0k3n"
+  }
+});
 
 // Enabled pinterest SDKa
 new Embedo({ pinterest: true });
